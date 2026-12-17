@@ -210,4 +210,4 @@ CHARTS = {
 ]
 }
 
-print(len(CHARTS["HARD"]))
+print(len(CHARTS["EASY" and "NORMAL" and "HARD"]))
