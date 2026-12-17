@@ -131,7 +131,7 @@ def register(name):
     global points, combo, max_combo, popup, popup_time
     counts[name] += 1
     points += WEIGHT[name]
-    if name == "MISS":
+    if name == "MISS" or name == "BAD":
         combo = 0
     else:
         combo += 1

@@ -5,7 +5,7 @@ from lane import Lane
  
  
 # 노트가 떨어지는 속도 (초당 픽셀)
-NOTE_SPEED = 450
+NOTE_SPEED = 900
  
 MISSED_COLOR = (70, 70, 80)
  
@@ -51,3 +51,5 @@ class Note:
             ),
             border_radius=8
         )
+
+print(NOTE_SPEED)
